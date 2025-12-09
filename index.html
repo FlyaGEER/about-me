@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про мене</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/main.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚓</text></svg>">
+</head>
+<body>
+    <!-- Волны фона -->
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+    <div class="wave wave-3"></div>
+    <div class="wave wave-4"></div>
+    
+    <!-- Кораблик -->
+    <div class="boat">
+        <div class="boat-body">
+            <div class="boat-sail"></div>
+            <div class="boat-flag">⚓</div>
+        </div>
+    </div>
+    
+    <!-- Пузырьки -->
+    <div class="bubbles-container"></div>
+    
+    <!-- Главный контейнер -->
+    <div class="container">
+        <!-- Заголовок -->
+        <header class="header">
+            <div class="photo-frame">
+                <div class="photo-animation">
+                    <img src="img/photo_2025-05-15_22-49-46.jpg" alt="Моя фотография" class="photo">
+                    <div class="photo-overlay">
+                        <div class="photo-icon"><i class="fas fa-anchor"></i></div>
+                    </div>
+                </div>
+                <div class="photo-decoration">
+                    <div class="decoration-circle"></div>
+                    <div class="decoration-wave"></div>
+                </div>
+            </div>
+            
+            <div class="header-content">
+                <h1 class="title">
+                    <span class="title-text">Смирнов Артем Олегович</span>
+                    <span class="title-underline"></span>
+                </h1>
+                <p class="subtitle">
+                    <i class="fas fa-graduation-cap"></i>
+                    Студент ВСП МФК ХДМА, судноводчеське відділення
+                </p>
+                
+                <div class="header-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-ship"></i></div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="days-at-sea">0</span>
+                            <span class="stat-label">днів у морі</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-camera"></i></div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="photos-taken">99+</span>
+                            <span class="stat-label">фотографій</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-code"></i></div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="projects-done">1</span>
+                            <span class="stat-label">проектів</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Основной контент -->
+        <main class="main-content">
+            <!-- Информация обо мне -->
+            <section class="info-section" id="about">
+                <div class="section-header">
+                    <h2><i class="fas fa-user"></i> Про мене</h2>
+                    <div class="section-wave"></div>
+                </div>
+                
+                <div class="info-content">
+                    <div class="info-text">
+                        <p>Привіт! Мене звати Артем.</p>
+                        <p>Я навчаюся в Морському фаховому коледжі Херсонської державної морської академії на судноводчеському відділенні.</p>
+                        <p>Я люблю фотографувати і програмувати.</p>
+                        <p>У вільний час граю і проводжу час з друзями.</p>
+                    </div>
+                    
+                    <div class="info-visual">
+                        <div class="compass">
+                            <div class="compass-circle">
+                                <div class="compass-direction">N</div>
+                                <div class="compass-direction">E</div>
+                                <div class="compass-direction">S</div>
+                                <div class="compass-direction">W</div>
+                                <div class="compass-needle">
+                                    <div class="needle-north"></div>
+                                    <div class="needle-south"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Детали -->
+            <section class="info-section" id="details">
+                <div class="section-header">
+                    <h2><i class="fas fa-info-circle"></i> Деталі</h2>
+                    <div class="section-wave"></div>
+                </div>
+                
+                <div class="details-container">
+                    <ul class="details-list">
+                        <li class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-birthday-cake"></i>
+                            </div>
+                            <div class="detail-content">
+                                <span class="detail-label">Дата народження:</span>
+                                <span class="detail-value">09.09.2009</span>
+                            </div>
+                        </li>
+                        <li class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="detail-content">
+                                <span class="detail-label">Група:</span>
+                                <span class="detail-value">К-122</span>
+                            </div>
+                        </li>
+                        <li class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="detail-content">
+                                <span class="detail-label">Instagram:</span>
+                                <a href="https://instagram.com/flyageer" target="_blank" class="detail-value link">@flyageer</a>
+                            </div>
+                        </li>
+                        <li class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="detail-content">
+                                <span class="detail-label">Місце навчання:</span>
+                                <span class="detail-value">ВСП МФК ХДМА</span>
+                            </div>
+                        </li>
+                        <li class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-water"></i>
+                            </div>
+                            <div class="detail-content">
+                                <span class="detail-label">Спеціальність:</span>
+                                <span class="detail-value">Судноводіння</span>
+                            </div>
+                        </li>
+                        <li class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="detail-content">
+                                <span class="detail-label">Захоплення:</span>
+                                <span class="detail-value">Фотографувати, програмування, Вивчення іноземних мов, вивчення релігій,
+                                    астрономія, 3Д моделювання, пишу музику... 
+                                </span>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="progress-container">
+                        <h3 class="progress-title">Мої навички</h3>
+                        
+                        <div class="progress-item">
+                            <div class="progress-label">
+                                <span>Судноводіння</span>
+                                <span class="progress-percent">25%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="25"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-item">
+                            <div class="progress-label">
+                                <span>Фотографування</span>
+                                <span class="progress-percent">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-item">
+                            <div class="progress-label">
+                                <span>Програмування</span>
+                                <span class="progress-percent">70%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="70"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-item">
+                            <div class="progress-label">
+                                <span>Англійська мова</span>
+                                <span class="progress-percent">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Контакты -->
+            <section class="info-section" id="contacts">
+                <div class="section-header">
+                    <h2><i class="fas fa-address-book"></i> Контакти</h2>
+                    <div class="section-wave"></div>
+                </div>
+                
+                <div class="contacts-container">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-content">
+                            <h3 class="contact-title">Email</h3>
+                            <a href="mailto:smyrnov.artem2009@gmail.com" class="contact-link">smyrnov.artem2009@gmail.com</a>
+                            <p class="contact-desc">Напишіть мені листа</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-content">
+                            <h3 class="contact-title">Телефон</h3>
+                            <a href="tel:+380955402780" class="contact-link">+380 95 540 27 80</a>
+                            <p class="contact-desc">Дзвоніть з 9:00 до 21:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <div class="contact-content">
+                            <h3 class="contact-title">Telegram</h3>
+                            <a href="https://t.me/FlyaGEER" target="_blank" class="contact-link">@FlyaGEER</a>
+                            <p class="contact-desc">Швидкий спосіб зв'язку</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3 class="form-title">Написати мені повідомлення</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ваше ім'я" required>
+                            <div class="form-icon"><i class="fas fa-user"></i></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Ваш email" required>
+                            <div class="form-icon"><i class="fas fa-envelope"></i></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Ваше повідомлення..." rows="4" required></textarea>
+                            <div class="form-icon"><i class="fas fa-comment"></i></div>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Відправити повідомлення
+                        </button>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </section>
+            
+            <!-- Галерея -->
+            <section class="info-section" id="gallery">
+                <div class="section-header">
+                    <h2><i class="fas fa-images"></i> Мої інтереси</h2>
+                    <div class="section-wave"></div>
+                </div>
+                
+                <div class="gallery-container">
+                    <div class="gallery-item">
+                        <div class="gallery-img" style="background-color: #1e3d8f;">
+                            <i class="fas fa-ship"></i>
+                        </div>
+                        <div class="gallery-content">
+                            <h3>Судноводіння</h3>
+                            <p>Вивчаю навігацію, управління судном та морські закони</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <div class="gallery-img" style="background-color: #2a9d8f;">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="gallery-content">
+                            <h3>Фотографія</h3>
+                            <p>Захоплююсь пейзажною та портретною фотографією</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <div class="gallery-img" style="background-color: #e76f51;">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="gallery-content">
+                            <h3>Програмування</h3>
+                            <p>Розробляю веб-сайти та вивчаю нові технології</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Футер -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-anchor">
+                        <i class="fas fa-anchor"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-name">Артем Смирнов</span>
+                        <span class="logo-sub">Судноводчеське відділення</span>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#about" class="footer-link">Про мене</a>
+                    <a href="#details" class="footer-link">Деталі</a>
+                    <a href="#contacts" class="footer-link">Контакти</a>
+                    <a href="#gallery" class="footer-link">Інтереси</a>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="https://instagram.com/flyageer" target="_blank" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://t.me/FlyaGEER" target="_blank" class="social-icon">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                    <a href="mailto:smyrnov.artem2009@gmail.com" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Смирнов Артем Олегович. Всі права захищені.</p>
+                <p class="footer-quote">"Море вічне, як мрія, і безкрає, як знання"</p>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Кнопка наверх -->
+    <button id="scrollTop" class="scroll-top-btn">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <!-- Скрипты -->
+    <script src="scripts/main.js"></script>
+</body>
+</html>
